@@ -38,19 +38,3 @@
 
 ---
 
-📂 Project Structure
-
-Flyvora/
-├── public/              # Static assets (images, icons)
-├── src/
-│   ├── assets/          # Project visual assets
-│   ├── components/      # Reusable UI components (ThemeToggleBtn, etc.)
-│   ├── pages/           # Page routes (Home, Packages, About, etc.)
-│   ├── firebase.js      # Firebase setup & configuration
-│   ├── App.jsx          # Root component & router
-│   └── main.jsx         # App entry point
-├── .gitignore
-├── index.html
-├── package.json
-├── tailwind.config.js
-└── vite.config.js
